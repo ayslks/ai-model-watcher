@@ -1,0 +1,16 @@
+# 本地敏感配置与运行时数据（绝不提交到 GitHub）
+.env
+.env.local
+state.json
+watcher.log
+watcher.log.*
+.watcher.lock
+pending_*.json
+latest_alert.html
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
