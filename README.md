@@ -63,3 +63,11 @@ python dashboard.py
   0 * * * * cd /opt/ai-model-watcher && /usr/bin/python3 watcher.py >> cron.log 2>&1
   ```
 - **Antigravity Remote Agents 云端托管**：参见 [CLOUD_SETUP.md](./CLOUD_SETUP.md)。
+
+---
+
+## 协议
+
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，source-available 协议）。
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
